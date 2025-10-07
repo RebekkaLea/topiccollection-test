@@ -5,7 +5,7 @@ Template site for publishing Bootstrap-themed HTML and PDF using [GitHub Action 
 ## Instructions
 
 1. Click on the "Use this template" green button on the top of this page
-2. Create a repository based on the template.
+2. Create a repository based on the template. HERE - TESTING 
   - **Be sure to select the "Include all branches" option. You will need all branches of the repository.**
 
 ### Next Steps and Requirements
